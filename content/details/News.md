@@ -7,6 +7,8 @@ layout: single
 
 \[Nov 2026\] Attended [CoRL 2026](https://2026.corl.org/) in Austin, Texas.
 
+\[2026\] Started my PhD in Computer Science at **The University of Texas at Austin**.
+
 \[Mar 2026\] Released [Thinking with Spatial Code](https://arxiv.org/abs/2603.05591), exploring explicit 3D representations for video reasoning.
 
 \[Feb 2025\] [AA-CLIP](https://arxiv.org/abs/2503.06661) was accepted to **CVPR 2025**.
