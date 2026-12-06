@@ -7,7 +7,7 @@ theme = 'poison'
 [params]
 brand = "Wenxin (Wendy) Ma 马雯芯"
 # remote_brand_image = 'https://github.com/USERNAME.png' # path to a remote file
-brand_image = "/pic/wendy-ma.jpg" # path to the image shown in the sidebar
+brand_image = "/pic/wendy-ma-profile.jpg" # path to the image shown in the sidebar
 description = "CS PhD student at UT Austin. Computer vision, active exploration, and medical AI."  # Used as default meta description if not specified in front matter
 dark_mode = false                 # optional - defaults to false
 favicon = "/pic/favicon.png"     # path to favicon (defaults to favicon.png)
