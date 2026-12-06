@@ -34,10 +34,6 @@ I earned my master’s at **USTC**’s [MIRACLE Lab](https://miracle.ustc.edu.cn
 
 {{% include "../details/Presentations.md" %}}
 
-## Teaching {#teaching}
-
-{{% include "../details/Teaching.md" %}}
-
 ## Professional service {#service}
 
 **Conference reviewer:** ICLR · NeurIPS
