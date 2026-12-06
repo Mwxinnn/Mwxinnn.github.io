@@ -17,7 +17,7 @@ layout: single
 
 \[Feb 2025\] 🎉 A new preprint released on arXiv.
 
-\[Nov 2024\] 🎉 Received **China National Scholarship** by Chinese Ministry of Education (Top 0.2%)!
+\[Nov 2024\] 🎉 Received **China National Scholarship** (Top 0.2%)!
 
 \[Jul 2024\] 🎉 A paper accepted by **WACV 2025 (oral)**!
 

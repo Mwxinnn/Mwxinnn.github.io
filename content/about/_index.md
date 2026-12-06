@@ -4,19 +4,11 @@ layout: single
 description: "Wenxin (Wendy) Ma’s research in computer vision, active exploration, and medical AI. Publications, research experience, and contact information."
 ---
 
-# Wenxin (Wendy) Ma <span class="name-zh" lang="zh">马雯芯</span>
+## About me {#about}
 
-I’m Wendy, a **first-year PhD student in Computer Science at The University of Texas at Austin**, advised by Prof. [Philipp Krähenbühl](https://www.philkr.net/). My research spans **computer vision** and **medical image analysis**, with an interest in active exploration and spatial and temporal reasoning.
+I’m Wendy, a **first-year PhD student in Computer Science at The University of Texas at Austin**, advised by Prof. [Philipp Krähenbühl](https://www.philkr.net/). My research spans **VLMs** and **post-training**, with an interest in active exploration and spatial and temporal reasoning.
 
-I joined the [MIRACLE Lab](https://miracle.ustc.edu.cn/main.html) at the **University of Science and Technology of China (USTC)** for my master’s studies in 2023, advised by Prof. [S. Kevin Zhou](https://scholar.google.com/citations?user=8eNm2GMAAAAJ&hl=en) and Prof. [Zihang Jiang](https://zihangjiang.github.io/). In April 2025, I joined **Johns Hopkins University** as a visiting scholar, working with Prof. [Alan Yuille](https://scholar.google.com/citations?user=FJ-huxgAAAAJ&hl=en) and [Jieneng Chen](https://beckschen.github.io/).
-
-Previously, I received my bachelor’s degree from the Zhiyuan Honored Program at **Shanghai Jiao Tong University**.
-
-<div class="cta-row">
-  <a class="btn-cv" href="/pic/CV.pdf">Download CV <span aria-hidden="true">↗</span></a>
-  <a class="btn-cv btn-cv-outline" href="mailto:mwxisj@gmail.com">Email me</a>
-  <a class="btn-cv btn-cv-outline" href="https://scholar.google.com/citations?user=r0-tZ8cAAAAJ&amp;hl=en">Google Scholar</a>
-</div>
+I earned my master’s at **USTC**’s [MIRACLE Lab](https://miracle.ustc.edu.cn/main.html) under Prof. [S. Kevin Zhou](https://scholar.google.com/citations?user=8eNm2GMAAAAJ&hl=en) and my bachelor’s through the Zhiyuan Honored Program at **Shanghai Jiao Tong University**.
 
 ## Research interests {#research}
 
@@ -52,7 +44,6 @@ Previously, I received my bachelor’s degree from the Zhiyuan Honored Program a
 
 **Journal reviewer:** Medical Image Analysis · IEEE Transactions on Multimedia (TMM)
 
-**Patent:** A System for Unsupervised Anomaly Detection (since September 2023)
 
 ## Honors & awards {#awards}
 

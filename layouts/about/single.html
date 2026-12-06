@@ -1,3 +1,1 @@
-{{ define "main" }}
-<article class="profile-page">{{ .Content }}</article>
-{{ end }}
+{{ partial "academic-profile.html" (.Site.GetPage "/about") }}

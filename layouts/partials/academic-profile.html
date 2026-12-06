@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.Title }}</title><meta name="description" content="{{ .Description }}">
+<link rel="icon" href="{{ site.Params.favicon }}">
+{{ with resources.Get "css/academic.css" | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+</head><body id="top">
+<nav aria-label="Main navigation"><div class="nav-inner"><a class="brand" href="#top">Wendy Ma</a><div class="nav-links"><a href="#about">About</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="/tips/">Notes</a></div></div></nav>
+<main><header class="hero">
+<img class="portrait" src="{{ site.Params.brand_image }}" alt="Portrait of Wendy Ma">
+<div><h1>Wenxin (Wendy) Ma <span lang="zh">马雯芯</span></h1>
+<p class="position">PhD student in Computer Science</p><p>The University of Texas at Austin</p>
+<div class="actions"><a href="{{ site.Params.email_url }}">Email</a><a href="{{ site.Params.google_scholar_url }}">Google Scholar</a><a href="{{ site.Params.github_url }}">GitHub</a><a href="{{ site.Params.linkedin_url }}">LinkedIn</a>{{ if fileExists "content/pic/CV.pdf" }}<a href="/pic/CV.pdf">CV</a>{{ end }}</div></div>
+</header><article>{{ .Content }}</article>
+</main><footer><a href="#top">Back to top ↑</a></footer></body></html>

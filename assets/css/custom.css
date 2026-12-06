@@ -228,3 +228,33 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--link-color); ou
 
 /* Keep the sidebar footer legible alongside the larger navigation. */
 .sidebar .footnote { font-size: .875rem; line-height: 1.6; }
+
+.publication { display: flow-root; }
+.publication .paper-figure {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: .65rem 0;
+}
+.publication .paper-thumb {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(100%, 24rem);
+  max-height: 10rem;
+  margin: 0;
+}
+@media (min-width: 760px) {
+  .publication:has(.paper-figure) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 34%);
+    column-gap: 1.25rem;
+  }
+  .publication > * { grid-column: 1; }
+  .publication > .paper-figure {
+    grid-column: 2;
+    grid-row: 1 / span 4;
+    align-self: center;
+    justify-self: center;
+  }
+}
