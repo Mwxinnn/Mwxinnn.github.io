@@ -3,6 +3,10 @@ title: 🔔 News
 layout: single
 ---
 
+\[Dec 2026\] Attending [NeurIPS 2026](https://neurips.cc/Conferences/2026/Sydney-AtTheConference) in Sydney, Australia.
+
+\[Nov 2026\] Attended [CoRL 2026](https://2026.corl.org/) in Austin, Texas.
+
 \[Mar 2026\] Released [Thinking with Spatial Code](https://arxiv.org/abs/2603.05591), exploring explicit 3D representations for video reasoning.
 
 \[Jan 2026\] Released [CausalSpatial](https://arxiv.org/abs/2601.13304), a benchmark for object-centric causal spatial reasoning.
